@@ -1,0 +1,44 @@
+genres:
+  sci-fi:
+    aliases: ["science fiction", "scifi", "sci fi", "sf"]
+  action:
+    aliases: ["action-adventure", "action movie"]
+  adventure:
+    aliases: ["quest", "expedition", "journey"]
+  drama:
+    aliases: ["character drama", "dramatic"]
+  thriller:
+    aliases: ["suspense", "suspense thriller"]
+  mystery:
+    aliases: ["whodunit", "detective", "noir"]
+  comedy:
+    aliases: ["funny", "humor", "romcom", "rom-com"]
+  romance:
+    aliases: ["love story"]
+  horror:
+    aliases: ["scary", "supernatural horror"]
+  fantasy:
+    aliases: ["sword and sorcery", "high fantasy", "urban fantasy"]
+  crime:
+    aliases: ["gangster", "heist", "caper"]
+  animation:
+    aliases: ["animated", "cartoon", "cg", "cgi", "stop motion", "stop-motion"]
+  family:
+    aliases: ["kids", "children", "kid friendly", "family friendly"]
+  biography:
+    aliases: ["biopic", "true story"]
+  history:
+    aliases: ["historical"]
+  war:
+    aliases: ["military", "combat"]
+  western:
+    aliases: ["cowboy"]
+  musical:
+    aliases: ["music film", "musical film", "singing"]
+  documentary:
+    aliases: ["doc", "nonfiction"]
+  sports:
+    aliases: ["sport", "athletics", "athlete"]
+  crime thriller:
+    aliases: ["crime-thriller", "crime suspense"]
+  

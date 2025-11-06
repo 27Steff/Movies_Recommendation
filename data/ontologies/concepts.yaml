@@ -1,0 +1,76 @@
+concepts:
+  time loop:
+    aliases: ["time-loop", "repeat the day", "groundhog day", "temporal loop"]
+    related: ["time travel", "reset"]
+  time travel:
+    aliases: ["time-travel", "go back in time"]
+    related: ["paradox", "future", "past"]
+  first contact:
+    aliases: ["alien contact", "extraterrestrial contact", "communicate with aliens"]
+    related: ["aliens", "linguistics", "translation"]
+  aliens:
+    aliases: ["alien", "extraterrestrial", "xenomorph"]
+    related: ["invasion", "first contact", "space"]
+  survival:
+    aliases: ["stranded", "stay alive", "castaway"]
+    related: ["isolation", "resourceful", "space", "wilderness"]
+  space:
+    aliases: ["outer space", "cosmos", "spacecraft", "astronaut", "interstellar travel"]
+    related: ["science fiction", "survival"]
+  heist:
+    aliases: ["robbery", "caper", "bank job", "crew job"]
+    related: ["crime", "plan", "twist"]
+  apocalypse:
+    aliases: ["post-apocalyptic", "end of the world", "doomsday"]
+    related: ["survival", "zombies", "pandemic"]
+  revenge:
+    aliases: ["vengeance", "payback"]
+    related: ["crime", "thriller"]
+  conspiracy:
+    aliases: ["cover-up", "government plot"]
+    related: ["thriller", "mystery"]
+  coming of age:
+    aliases: ["growing up", "teen journey"]
+    related: ["drama", "romance"]
+  found footage:
+    aliases: ["camcorder horror", "mock documentary"]
+    related: ["horror"]
+  fish out of water:
+    aliases: ["out of place", "culture clash"]
+    related: ["comedy", "drama"]
+  pixar:
+    aliases: ["disney pixar"]
+    related: ["animation", "family", "friendship"]
+  disney:
+    aliases: ["walt disney", "disney animation", "disney studios"]
+    related: ["animation", "family", "princess"]
+  dreamworks:
+    aliases: ["dreamworks animation"]
+    related: ["animation", "family"]
+  illumination:
+    aliases: ["illumination entertainment"]
+    related: ["animation", "family"]
+  talking animals:
+    aliases: ["animal characters", "animal sidekick"]
+    related: ["animation", "family", "comedy"]
+  princess:
+    aliases: ["fairy tale", "fairytale", "royal"]
+    related: ["disney", "romance", "musical"]
+  friendship:
+    aliases: ["best friends", "found family", "buddy"]
+    related: ["coming of age", "family", "comedy"]
+  robots:
+    aliases: ["robot", "android", "ai friend"]
+    related: ["sci-fi", "pixar"]
+  superheroes:
+    aliases: ["super hero", "super-hero", "hero powers"]
+    related: ["action", "family"]
+  christmas:
+    aliases: ["holiday", "xmas"]
+    related: ["family", "comedy"]
+  halloween:
+    aliases: ["spooky", "trick or treat"]
+    related: ["family", "animation"]
+  short film:
+    aliases: ["short", "animated short"]
+    related: ["animation", "pixar"]

@@ -1,0 +1,44 @@
+# Environment variables
+.env
+.env.local
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments - ADD THIS
+venv/
+env/
+ENV/
+.venv
+recomed/
+
+# Cache directories
+.cache/
+*.cache
+
+# Large data files - ADD THIS
+*.pkl
+*.pickle
+*.index
+data/*.csv
+data/*.pkl
+data/*.index
+
+# IDE & Editor
+.vscode/
+.idea/
+*.cson
+.atom/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.log
+.pytest_cache/
